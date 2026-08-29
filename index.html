@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Souvik Shome — SDET / Software Test Engineer</title>
+    <meta
+      name="description"
+      content="Souvik Shome — SDET with 8 years building automation frameworks, CI/CD pipelines, and quality engineering practices for distributed systems."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%20fill='%234fd1ff'%3E%E2%9C%93%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#top" class="nav-brand">
+          <span class="brand-mark">&gt;_</span>souvik<span class="brand-dim"
+            >.shome</span
+          >
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">about</a>
+          <a href="#experience">experience</a>
+          <a href="#skills">skills</a>
+          <a href="#domains">domains</a>
+          <a href="#contact" class="nav-cta">contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="dot"></span>available for new opportunities
+          </p>
+          <h1 class="hero-title">Souvik Shome</h1>
+          <p class="hero-role">
+            SDET <span class="slash">/</span> Software Test Engineer
+          </p>
+          <p class="hero-desc">
+            I design automation frameworks and test strategies for distributed
+            systems — the kind of work that turns fragile release cycles into
+            ones a team can trust. Eight years across banking, healthcare,
+            airline, and communications platforms.
+          </p>
+          <div class="hero-actions">
+            <a href="#experience" class="btn btn-primary">View experience</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>8</strong> years in test automation</span>
+            <span><strong>3</strong> production engineering orgs</span>
+            <span><strong>5</strong> industry domains</span>
+          </div>
+        </div>
+
+        <div
+          class="hero-terminal"
+          role="img"
+          aria-label="Terminal showing automated test suite results for Souvik Shome's career"
+        >
+          <div class="terminal-chrome">
+            <span class="tdot tdot-red"></span>
+            <span class="tdot tdot-yellow"></span>
+            <span class="tdot tdot-green"></span>
+            <span class="terminal-title">zsh — souvik@sdet</span>
+          </div>
+          <pre class="terminal-body" id="terminalBody"></pre>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2 class="section-title">
+              Quality isn't a phase.<br />It's built in.
+            </h2>
+            <p>
+              I'm a Software Test Engineer who spends most of my day inside
+              CI/CD pipelines, gRPC services, and BDD specs — building the
+              automation layer that catches regressions before a customer ever
+              sees them. My background spans core banking platforms, healthcare
+              systems, airline software, and event-driven microservices, which
+              means I've learned to adapt test strategy to whatever the domain
+              actually demands, not a one-size-fits-all playbook.
+            </p>
+            <p>
+              Lately that's meant shifting testing left — getting developers
+              comfortable writing their own exploratory and acceptance tests —
+              while I focus on the framework, infrastructure, and release
+              engineering that makes that possible at scale.
+            </p>
+            <div class="about-facts">
+              <div class="fact">
+                <span class="fact-num">&lt;5</span>
+                <span class="fact-label"
+                  >production defects post-GA on current platform</span
+                >
+              </div>
+              <div class="fact">
+                <span class="fact-num">12+</span>
+                <span class="fact-label"
+                  >automation tools &amp; frameworks in active use</span
+                >
+              </div>
+              <div class="fact">
+                <span class="fact-num">2013</span>
+                <span class="fact-label"
+                  >B.Tech, Electronics &amp; Communication Engineering</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="about-side">
+            <div class="code-card">
+              <span class="tok-kw">const</span>
+              <span class="tok-var">engineer</span> = {
+              <span class="tok-key">role</span>:
+              <span class="tok-str">'SDET'</span>,
+              <span class="tok-key">basedIn</span>:
+              <span class="tok-str">'Bangalore, IN'</span>,
+              <span class="tok-key">focus</span>: [
+              <span class="tok-str">'test strategy'</span>,
+              <span class="tok-str">'automation frameworks'</span>,
+              <span class="tok-str">'CI/CD &amp; release eng.'</span>,
+              <span class="tok-str">'shift-left testing'</span>
+              ],
+              <span class="tok-key">languages</span>: [
+              <span class="tok-str">'Java'</span>,
+              <span class="tok-str">'JavaScript'</span>,
+              <span class="tok-str">'TypeScript'</span>
+              ],
+              <span class="tok-key">availability</span>:
+              <span class="tok-kw">true</span>
+              };
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section-alt" id="experience">
+      <div class="section-inner">
+        <h2 class="section-title">Career test log</h2>
+        <p class="section-sub">
+          Three roles, one throughline: build the automation that lets teams
+          ship faster without breaking things.
+        </p>
+
+        <div class="timeline">
+          <article class="spec-block">
+            <div class="spec-head">
+              <span class="tok-fn">it</span><span class="tok-punct">(</span
+              ><span class="tok-str">'led quality engineering at Poppulo'</span
+              ><span class="tok-punct">,</span>
+              <span class="tok-kw">async</span>
+              <span class="tok-punct">() =&gt; {</span>
+            </div>
+            <div class="spec-meta">
+              <span class="role-title">Software Test Engineer II</span>
+              <span class="role-org">Poppulo · Bangalore</span>
+              <span class="role-date">Apr 2025 — Present</span>
+            </div>
+            <ul class="spec-list">
+              <li>
+                <span class="pass">✓</span> Led test strategy and quality
+                engineering for an event-driven microservices platform
+                (EventHub-based workflows), improving integration test coverage
+                and embedding automated tests into CI/CD (PR pipelines) for
+                reliable cross-service validation.
+              </li>
+              <li>
+                <span class="pass">✓</span> Built automation frameworks for
+                distributed systems — integration and load testing (k6) for
+                gRPC-based services, plus E2E testing with Playwright —
+                integrated into release pipelines to enhance system reliability.
+              </li>
+              <li>
+                <span class="pass">✓</span> Drove shift-left testing by enabling
+                developer adoption of exploratory and acceptance testing,
+                resulting in <strong>&lt;5 production defects</strong> post
+                GA/MVP and eliminating pre-release regression bottlenecks.
+              </li>
+              <li>
+                <span class="pass">✓</span> Supported release engineering and
+                production operations — monitoring CI/CD pipelines and service
+                health, and running POCs to evaluate and select testing tools
+                for the wider team.
+              </li>
+            </ul>
+            <div class="spec-tail">});</div>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-head">
+              <span class="tok-fn">it</span><span class="tok-punct">(</span
+              ><span class="tok-str">'scaled QA automation at Bottomline'</span
+              ><span class="tok-punct">,</span>
+              <span class="tok-kw">async</span>
+              <span class="tok-punct">() =&gt; {</span>
+            </div>
+            <div class="spec-meta">
+              <span class="role-title">Senior QA Automation Engineer</span>
+              <span class="role-org">Bottomline Technologies · Bangalore</span>
+              <span class="role-date">Oct 2021 — Apr 2025</span>
+            </div>
+            <ul class="spec-list">
+              <li>
+                <span class="pass">✓</span> Built scalable Playwright &amp;
+                Appium automation frameworks and optimized Jenkins CI/CD
+                pipelines (Groovy) with parallel execution for enterprise core
+                banking applications.
+              </li>
+              <li>
+                <span class="pass">✓</span> Developed Cypress (BDD) automation
+                frameworks for a B2B payment application.
+              </li>
+              <li>
+                <span class="pass">✓</span> Executed end-to-end integration
+                testing across UI, API, and SOAP/REST services, ensuring data
+                integrity across the platform.
+              </li>
+            </ul>
+            <div class="spec-tail">});</div>
+          </article>
+
+          <article class="spec-block">
+            <div class="spec-head">
+              <span class="tok-fn">it</span><span class="tok-punct">(</span
+              ><span class="tok-str">'built the foundation at Mindtree'</span
+              ><span class="tok-punct">,</span>
+              <span class="tok-kw">async</span>
+              <span class="tok-punct">() =&gt; {</span>
+            </div>
+            <div class="spec-meta">
+              <span class="role-title">SDET</span>
+              <span class="role-org">Mindtree Ltd · Bangalore / Chennai</span>
+              <span class="role-date">Jun 2018 — Sep 2021</span>
+            </div>
+            <ul class="spec-list">
+              <li>
+                <span class="pass">✓</span> Enhanced test automation frameworks
+                (Selenium, TestNG) with data-driven design and Selenium Grid to
+                enable scalable, cross-browser parallel execution.
+              </li>
+              <li>
+                <span class="pass">✓</span> Integrated API automation
+                (RestAssured) and ran performance testing (JMeter) to strengthen
+                backend validation, improve end-to-end coverage, and surface
+                system bottlenecks.
+              </li>
+            </ul>
+            <div class="spec-tail">});</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <h2 class="section-title">Stack &amp; tooling</h2>
+        <p class="section-sub">
+          Everything below has shipped in production, not just a sandbox.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> Languages</h3>
+            <div class="tag-row">
+              <span class="tag">Java</span><span class="tag">JavaScript</span
+              ><span class="tag">TypeScript</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> UI / Mobile Automation</h3>
+            <div class="tag-row">
+              <span class="tag">Playwright</span
+              ><span class="tag">Selenium</span><span class="tag">Cypress</span
+              ><span class="tag">Appium</span><span class="tag">Perfecto</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> API Testing</h3>
+            <div class="tag-row">
+              <span class="tag">REST</span><span class="tag">SOAP</span
+              ><span class="tag">GraphQL</span><span class="tag">gRPC</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> API Testing Tools</h3>
+            <div class="tag-row">
+              <span class="tag">Postman</span
+              ><span class="tag">Rest Assured</span
+              ><span class="tag">Ready API</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> Frameworks</h3>
+            <div class="tag-row">
+              <span class="tag">TestNG</span><span class="tag">JUnit</span
+              ><span class="tag">Cucumber</span><span class="tag">BDD</span
+              ><span class="tag">Mocha</span
+              ><span class="tag">Playwright Test</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> Build Tools</h3>
+            <div class="tag-row">
+              <span class="tag">Maven</span><span class="tag">Gradle</span
+              ><span class="tag">npm</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> CI / DevOps</h3>
+            <div class="tag-row">
+              <span class="tag">Jenkins</span><span class="tag">Git</span
+              ><span class="tag">Docker</span><span class="tag">Azure</span
+              ><span class="tag">GitLab</span
+              ><span class="tag">GitHub Actions</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3><span class="skill-icon">◤</span> Cloud (AWS)</h3>
+            <div class="tag-row">
+              <span class="tag">DynamoDB</span
+              ><span class="tag">CloudWatch</span
+              ><span class="tag">Amazon Aurora</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>
+              <span class="skill-icon">◤</span> Version Control &amp; AI Tools
+            </h3>
+            <div class="tag-row">
+              <span class="tag">Git</span><span class="tag">SVN</span
+              ><span class="tag">GitLab Duo</span
+              ><span class="tag">Claude Code</span
+              ><span class="tag">ChatGPT</span><span class="tag">Codex</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOMAINS ============ -->
+    <section class="section section-alt" id="domains">
+      <div class="section-inner">
+        <h2 class="section-title">Where I've shipped tests</h2>
+        <p class="section-sub">
+          Different industries break in different ways — here's where I've
+          learned that firsthand.
+        </p>
+
+        <div class="domain-grid">
+          <div class="domain-card">
+            <span class="domain-index">01</span>
+            <h3>Employee Comm</h3>
+            <p>
+              Event-driven microservices and workflow platforms used by internal
+              comms teams at scale.
+            </p>
+          </div>
+          <div class="domain-card">
+            <span class="domain-index">02</span>
+            <h3>Core Banking</h3>
+            <p>
+              Enterprise payment systems where data integrity and regression
+              risk carry real financial weight.
+            </p>
+          </div>
+          <div class="domain-card">
+            <span class="domain-index">03</span>
+            <h3>Healthcare</h3>
+            <p>
+              Systems where a missed edge case isn't just a bug — it's a
+              compliance and safety issue.
+            </p>
+          </div>
+          <div class="domain-card">
+            <span class="domain-index">04</span>
+            <h3>Airline</h3>
+            <p>
+              High-throughput, high-availability platforms with unforgiving
+              uptime expectations.
+            </p>
+          </div>
+          <div class="domain-card">
+            <span class="domain-index">05</span>
+            <h3>Data Management</h3>
+            <p>
+              Backend-heavy systems where API and integration testing matter
+              more than UI polish.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <footer class="contact" id="contact">
+      <div class="section-inner contact-inner">
+        <h2 class="section-title">Let's talk testing.</h2>
+        <p class="section-sub">
+          Open to SDET, QA automation, and quality engineering roles. Reach out
+          directly — no recruiter middleware needed.
+        </p>
+
+        <div class="contact-cards">
+          <a href="mailto:souviks169@gmail.com" class="contact-card">
+            <span class="contact-label">email</span>
+            <span class="contact-value">souviks169@gmail.com</span>
+          </a>
+          <a href="tel:+918961199901" class="contact-card">
+            <span class="contact-label">phone</span>
+            <span class="contact-value">+91 89611 99901</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/souvik-shome-809a4997/"
+            class="contact-card"
+            id="linkedinLink"
+          >
+            <span class="contact-label">linkedin</span>
+            <span class="contact-value"></span>
+          </a>
+          <a
+            href="https://github.com/SouvikShome11"
+            class="contact-card"
+            id="githubLink"
+          >
+            <span class="contact-label">github</span>
+            <span class="contact-value">Click Here</span>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <span
+            >© <span id="year"></span> Souvik Shome. Built with plain HTML, CSS
+            &amp; JS.</span
+          >
+          <a href="#top">back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
